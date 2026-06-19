@@ -11,62 +11,66 @@ const config: Config = {
   theme: {
   	extend: {
   		colors: {
-  			background: 'hsl(var(--background))',
-  			foreground: 'hsl(var(--foreground))',
-  			card: {
-  				DEFAULT: 'hsl(var(--card))',
-  				foreground: 'hsl(var(--card-foreground))'
-  			},
-  			popover: {
-  				DEFAULT: 'hsl(var(--popover))',
-  				foreground: 'hsl(var(--popover-foreground))'
-  			},
-  			primary: {
-  				DEFAULT: 'hsl(var(--primary))',
-  				foreground: 'hsl(var(--primary-foreground))'
-  			},
-  			secondary: {
-  				DEFAULT: 'hsl(var(--secondary))',
-  				foreground: 'hsl(var(--secondary-foreground))'
-  			},
-  			muted: {
-  				DEFAULT: 'hsl(var(--muted))',
-  				foreground: 'hsl(var(--muted-foreground))'
-  			},
-  			accent: {
-  				DEFAULT: 'hsl(var(--accent))',
-  				foreground: 'hsl(var(--accent-foreground))'
-  			},
-  			destructive: {
-  				DEFAULT: 'hsl(var(--destructive))',
-  				foreground: 'hsl(var(--destructive-foreground))'
-  			},
-  			border: 'hsl(var(--border))',
-  			input: 'hsl(var(--input))',
-  			ring: 'hsl(var(--ring))',
-  			chart: {
-  				'1': 'hsl(var(--chart-1))',
-  				'2': 'hsl(var(--chart-2))',
-  				'3': 'hsl(var(--chart-3))',
-  				'4': 'hsl(var(--chart-4))',
-  				'5': 'hsl(var(--chart-5))'
-  			},
-  			sidebar: {
-  				DEFAULT: 'hsl(var(--sidebar-background))',
-  				foreground: 'hsl(var(--sidebar-foreground))',
-  				primary: 'hsl(var(--sidebar-primary))',
-  				'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
-  				accent: 'hsl(var(--sidebar-accent))',
-  				'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
-  				border: 'hsl(var(--sidebar-border))',
-  				ring: 'hsl(var(--sidebar-ring))'
-  			}
+            "on-tertiary-fixed-variant": "#54358a",
+            "surface-container-high": "#2c2927",
+            "surface-bright": "#3c3936",
+            "inverse-surface": "#e8e1dd",
+            "on-background": "#e8e1dd",
+            "on-primary-fixed": "#2a1700",
+            "tertiary-fixed": "#ebdcff",
+            "on-surface": "#e8e1dd",
+            "tertiary-container": "#c3a1ff",
+            "inverse-primary": "#855300",
+            "secondary-fixed-dim": "#54d9d9",
+            "surface-container-lowest": "#100e0c",
+            "surface-container-highest": "#373432",
+            "on-primary": "#472a00",
+            "primary-fixed-dim": "#ffb95e",
+            "inverse-on-surface": "#33302d",
+            "on-primary-container": "#613c00",
+            "on-secondary": "#003737",
+            "surface-dim": "#151311",
+            "tertiary-fixed-dim": "#d4bbff",
+            "secondary": "#54d9d9",
+            "tertiary": "#dac3ff",
+            "secondary-container": "#00adad",
+            "surface-container": "#221f1d",
+            "surface-variant": "#373432",
+            "on-tertiary": "#3d1b72",
+            "primary": "#ffc276",
+            "surface-container-low": "#1e1b19",
+            "on-secondary-container": "#003a3a",
+            "primary-fixed": "#ffddb8",
+            "on-surface-variant": "#d6c3b1",
+            "on-primary-fixed-variant": "#653e00",
+            "background": "#151311",
+            "error": "#ffb4ab",
+            "surface": "#151311",
+            "on-error": "#690005",
+            "on-secondary-fixed-variant": "#004f50",
+            "on-secondary-fixed": "#002020",
+            "on-tertiary-fixed": "#260058",
+            "on-error-container": "#ffdad6",
+            "secondary-fixed": "#75f6f6",
+            "outline": "#9e8e7d",
+            "surface-tint": "#ffb95e",
+            "error-container": "#93000a",
+            "on-tertiary-container": "#523287",
+            "primary-container": "#e8a44a",
+            "outline-variant": "#514537"
   		},
   		borderRadius: {
-  			lg: 'var(--radius)',
-  			md: 'calc(var(--radius) - 2px)',
-  			sm: 'calc(var(--radius) - 4px)'
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
   		},
+        fontFamily: {
+            "headline": ["Cormorant Garamond", "serif"],
+            "body": ["Outfit", "sans-serif"],
+            "label": ["JetBrains Mono", "monospace"],
+            "stats": ["JetBrains Mono", "monospace"]
+        },
   		keyframes: {
   			'accordion-down': {
   				from: {
